@@ -28,3 +28,7 @@ source .venv/bin/activate   # Mac/Linux
 # or: source .venv/Scripts/activate  (Windows Git Bash)
 pip install -r requirements-prework.txt
 ```
+## How to run
+1. Activate environment: `source .venv/Scripts/activate`
+2. Run code: `python scripts/sanity.py`
+3. Result: Verify the success message appears.
