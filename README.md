@@ -28,3 +28,9 @@ source .venv/bin/activate   # Mac/Linux
 # or: source .venv/Scripts/activate  (Windows Git Bash)
 pip install -r requirements-prework.txt
 ```
+# Engineering Hygiene Project
+
+## How to run
+1. Install dependencies: pip install -r requirements-prework.txt
+2. Activate venv: source .venv/Scripts/activate
+3. Run sanity check: python scripts/sanity.py
